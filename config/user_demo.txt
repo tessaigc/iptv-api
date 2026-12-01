@@ -1,32 +1,32 @@
 # Tessa USA TV,#genre#
-5StarMax,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/f/fc/5StarMax_Logo.svg
-ABC,http://sbhgoldpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=548954&extension=ts&play_token=wvTkS0E42h&sn2=,https://commons.wikimedia.org/wiki/Special:Redirect/file/ABC-2021-LOGO.svg?width=600
-Animal Planet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/2018%20Animal%20Planet%20logo.svg?width=600
-CBS,http://sbhgoldpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=dpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=549636&extension=ts&play&extension=ts&sn2=,https://commons.wikimedia.org/wiki/Special:Redirect/file/CBS_logo.svg?width=600
-CMT,http://23.237.104.106:8080/USA_CMT/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/CMT_(TV_channel)_logo.svg?width=600
-Cooking Channel,http://23.237.104.106:8080/USA_COOKING/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking_Channel.svg?width=600
-Crime & Investigation,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/mpegts,http://dtil.tmsimg.com/assets/s61469_ll_h15_ab.png?w=360&h=270
-Destination America,http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8,http://dtil.tmsimg.com/assets/s60468_ll_h15_aa.png?w=360&h=270
-Discovery Channel,http://tv14s.xyz:8080/philadam@rogers.com/eIMpyjb5R6/46720,https://commons.wikimedia.org/wiki/Special:Redirect/file/Discovery_Channel_Logo.svg?width=600
-ESPN,http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_logo.svg?width=600
-ESPN2,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D386,https://upload.wikimedia.org/wikipedia/commons/9/91/Espn2.svg
-Food Network,http://23.237.104.106:8080/USA_FOOD_NETWORK/tracks-v1a1/mono.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Food_Network_Logo.svg?width=600
-Fuse,http://23.237.104.106:8080/USA_FUSE/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Fuse_(TV_channel)_logo.svg?width=600
-Investigation Discovery,http://4.30.180.36:8420/investigationdiscovery/index.m3u8?token=test,https://commons.wikimedia.org/wiki/Special:Redirect/file/Investigation_Discovery_logo.svg?width=600
-ION,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/a5e7ebd8-80a4-49ed-8337-3f63f84673cc/1.m3u8,https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg
-Lifetime,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D326,https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Lifetime_2020.svg
-MTV,http://23.237.104.106:8080/USA_MTV/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/MTV_Logo.svg?width=600
-MoreMax,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/MoreMax_logo.svg?width=600
-Nat Geo,http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Geographic_logo.svg?width=600
-Nat Geo Wild,http://23.237.104.106:8080/USA_NAT_GEO_WILD/tracks-v1a1/mono.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_Nat_Geo_Wild.svg?width=600
-NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/NBA_TV_logo.svg?width=600
-NBC,http://170.254.17.2/NBC/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/NBC_logo_2022.svg?width=600
-Outdoor Channel,http://23.237.104.106:8080/USA_OUTDOOR/mpegts,https://commons.wikimedia.org/wiki/Special:Redirect/file/Outdoor_Channel_logo.svg?width=600
-Paramount Network,http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Paramount_Network_logo.svg?width=600
-Showtime Family,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/tracks-v1a1/mono.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Showtime_logo.svg?width=600
-Starz Kids & Family,http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Starz_logo.svg?width=600
-Syfy,http://23.237.104.106:8080/USA_SYFY/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Syfy_Logo.svg?width=600
-USA Network,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D343,https://upload.wikimedia.org/wikipedia/commons/5/5d/USA_Network_2025_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
-VICE TV,http://23.237.104.106:8080/USA_VICETV/index.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Vice_TV_logo.svg?width=600
-WE tv,http://23.237.104.106:8080/USA_WE_TV/tracks-v1a1/mono.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/WE_tv_logo.svg?width=600
-Women's Sports Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8,https://commons.wikimedia.org/wiki/Special:Redirect/file/Womens_Sports_Network_logo.svg?width=600
+5StarMax,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8$!,https://upload.wikimedia.org/wikipedia/commons/f/fc/5StarMax_Logo.svg
+ABC,http://sbhgoldpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=548954&extension=ts&play_token=wvTkS0E42h&sn2=$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/ABC-2021-LOGO.svg?width=600
+Animal Planet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/2018%20Animal%20Planet%20logo.svg?width=600
+CBS,http://sbhgoldpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=dpro.org:80/play/live.php?mac=00:1A:79:12:12:66&stream=549636&extension=ts&play&extension=ts&sn2=$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/CBS_logo.svg?width=600
+CMT,http://23.237.104.106:8080/USA_CMT/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/CMT_(TV_channel)_logo.svg?width=600
+Cooking Channel,http://23.237.104.106:8080/USA_COOKING/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking_Channel.svg?width=600
+Crime & Investigation,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/mpegts$!,http://dtil.tmsimg.com/assets/s61469_ll_h15_ab.png?w=360&h=270
+Destination America,http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8$!,http://dtil.tmsimg.com/assets/s60468_ll_h15_aa.png?w=360&h=270
+Discovery Channel,http://tv14s.xyz:8080/philadam@rogers.com/eIMpyjb5R6/46720$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Discovery_Channel_Logo.svg?width=600
+ESPN,http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_logo.svg?width=600
+ESPN2,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D386$!,https://upload.wikimedia.org/wikipedia/commons/9/91/Espn2.svg
+Food Network,http://23.237.104.106:8080/USA_FOOD_NETWORK/tracks-v1a1/mono.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Food_Network_Logo.svg?width=600
+Fuse,http://23.237.104.106:8080/USA_FUSE/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Fuse_(TV_channel)_logo.svg?width=600
+Investigation Discovery,http://4.30.180.36:8420/investigationdiscovery/index.m3u8?token=test$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Investigation_Discovery_logo.svg?width=600
+ION,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/a5e7ebd8-80a4-49ed-8337-3f63f84673cc/1.m3u8$!,https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg
+Lifetime,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D326$!,https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Lifetime_2020.svg
+MTV,http://23.237.104.106:8080/USA_MTV/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/MTV_Logo.svg?width=600
+MoreMax,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/MoreMax_logo.svg?width=600
+Nat Geo,http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Geographic_logo.svg?width=600
+Nat Geo Wild,http://23.237.104.106:8080/USA_NAT_GEO_WILD/tracks-v1a1/mono.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_Nat_Geo_Wild.svg?width=600
+NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/NBA_TV_logo.svg?width=600
+NBC,http://170.254.17.2/NBC/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/NBC_logo_2022.svg?width=600
+Outdoor Channel,http://23.237.104.106:8080/USA_OUTDOOR/mpegts$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Outdoor_Channel_logo.svg?width=600
+Paramount Network,http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Paramount_Network_logo.svg?width=600
+Showtime Family,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/tracks-v1a1/mono.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Showtime_logo.svg?width=600
+Starz Kids & Family,http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Starz_logo.svg?width=600
+Syfy,http://23.237.104.106:8080/USA_SYFY/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Syfy_Logo.svg?width=600
+USA Network,https://p01--easyproxy--vyrnlb6y7md8.code.run/proxy/manifest.m3u8?url=https%3A%2F%2Fthedaddy.li%2Fwatch.php%3Fid%3D343$!,https://upload.wikimedia.org/wikipedia/commons/5/5d/USA_Network_2025_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+VICE TV,http://23.237.104.106:8080/USA_VICETV/index.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Vice_TV_logo.svg?width=600
+WE tv,http://23.237.104.106:8080/USA_WE_TV/tracks-v1a1/mono.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/WE_tv_logo.svg?width=600
+Women's Sports Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8$!,https://commons.wikimedia.org/wiki/Special:Redirect/file/Womens_Sports_Network_logo.svg?width=600
